@@ -174,6 +174,7 @@ export default function MoreScreen() {
             {can('expenses') && <MenuItem icon="receipt-outline" label={tr('Expenses', 'المصروفات')} onPress={() => router.push('/expenses')} />}
             {can('loans') && <MenuItem icon="card-outline" label={tr('Loans', 'السُلف والقروض')} onPress={() => router.push('/loans')} />}
             {can('documents') && <MenuItem icon="folder-open-outline" label={tr('My documents', 'مستنداتي')} onPress={() => router.push('/documents')} />}
+            {can('requests') && <MenuItem icon="alert-circle-outline" label={tr('My penalties', 'جزاءاتي')} onPress={() => router.push('/penalties')} />}
             <MenuItem icon="person-circle-outline" label={tr('My space', 'مساحتي الشخصية')} onPress={() => router.push('/my-space')} />
           </Card>
         </View>
